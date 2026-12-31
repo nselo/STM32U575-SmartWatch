@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.21.2">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="G5ClockScreenapply" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">保存</Translation>
+      </Text>
+      <Text Id="G5ClockScreensync" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">系统时间</Translation>
+      </Text>
+      <Text Id="G5ClockScreenminuteMinus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="G5ClockScreenminuteInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">01</Translation>
+      </Text>
+      <Text Id="G5ClockScreenminute" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5ClockScreenminutePlus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="G5ClockScreenminuteTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">分</Translation>
+      </Text>
+      <Text Id="G5ClockScreenhourMinus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="G5ClockScreenhourInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">01</Translation>
+      </Text>
+      <Text Id="G5ClockScreenhour" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5ClockScreenhourPlus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="G5ClockScreenhourTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">时</Translation>
+      </Text>
+      <Text Id="G5ClockScreendayMinus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="G5ClockScreendayInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">01</Translation>
+      </Text>
+      <Text Id="G5ClockScreenday" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5ClockScreendayPlus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="G5ClockScreendayTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">日</Translation>
+      </Text>
+      <Text Id="G5ClockScreenmonthMinus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="G5ClockScreenmonthInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">01</Translation>
+      </Text>
+      <Text Id="G5ClockScreenmonth" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5ClockScreenmonthPlus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="G5ClockScreenmonthTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">月</Translation>
+      </Text>
+      <Text Id="G5ClockScreenyearMinus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="G5ClockScreenyearInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">2026</Translation>
+      </Text>
+      <Text Id="G5ClockScreenyear" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5ClockScreenyearPlus" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="G5ClockScreenyearTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">年</Translation>
+      </Text>
+      <Text Id="G5ClockScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">日期与时间</Translation>
+      </Text>
+      <Text Id="G5AboutScreendisplayInfo" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">320 × 240    TouchGFX 4.21.2</Translation>
+      </Text>
+      <Text Id="G5AboutScreenmodelName" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">STM32U575RIT6</Translation>
+      </Text>
+      <Text Id="G5AboutScreenname" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">Group5</Translation>
+      </Text>
+      <Text Id="G5AboutScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">关于设备</Translation>
+      </Text>
+      <Text Id="G5SettingsScreenaboutLink" Alignment="Right" TypographyId="Typography_00">
+        <Translation Language="GB">Group5  ›</Translation>
+      </Text>
+      <Text Id="G5SettingsScreenaboutLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">关于设备</Translation>
+      </Text>
+      <Text Id="G5SettingsScreensoundLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">触控提示音</Translation>
+      </Text>
+      <Text Id="G5SettingsScreensecondsLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">显示秒数</Translation>
+      </Text>
+      <Text Id="G5SettingsScreenformatLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">24 小时制</Translation>
+      </Text>
+      <Text Id="G5SettingsScreentimeLink" Alignment="Right" TypographyId="Typography_00">
+        <Translation Language="GB">调整  ›</Translation>
+      </Text>
+      <Text Id="G5SettingsScreentimeLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">日期与时间</Translation>
+      </Text>
+      <Text Id="G5SettingsScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">设置</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenlightUnit" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">lx</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenlightInit" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">320</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenlight" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenlightLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">光照强度</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenhumidityUnit" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">%</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenhumidityInit" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">58</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenhumidity" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenhumidityLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">相对湿度</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreentemperatureUnit" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">°C</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreentemperatureInit" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">26.5</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreentemperature" Alignment="Right" TypographyId="Watch32">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreentemperatureLabel" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">温度</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenhint" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">模拟数据</Translation>
+      </Text>
+      <Text Id="G5EnvironmentScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">环境</Translation>
+      </Text>
+      <Text Id="G5HealthScreenmeasureLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">开始测量</Translation>
+      </Text>
+      <Text Id="G5HealthScreenstopLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">停止测量</Translation>
+      </Text>
+      <Text Id="G5HealthScreenoxygenInit" Alignment="Center" TypographyId="Watch32">
+        <Translation Language="GB">98</Translation>
+      </Text>
+      <Text Id="G5HealthScreenoxygen" Alignment="Center" TypographyId="Watch32">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5HealthScreenoxygenTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">血氧 (%)</Translation>
+      </Text>
+      <Text Id="G5HealthScreenpulseInit" Alignment="Center" TypographyId="Watch32">
+        <Translation Language="GB">78</Translation>
+      </Text>
+      <Text Id="G5HealthScreenpulse" Alignment="Center" TypographyId="Watch32">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5HealthScreenpulseTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">心率 (bpm)</Translation>
+      </Text>
+      <Text Id="G5HealthScreenhint" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">模拟数据</Translation>
+      </Text>
+      <Text Id="G5HealthScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">健康</Translation>
+      </Text>
+      <Text Id="G5TimerScreenresumeLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">继续</Translation>
+      </Text>
+      <Text Id="G5TimerScreenpauseLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">暂停</Translation>
+      </Text>
+      <Text Id="G5TimerScreenstartLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">开始</Translation>
+      </Text>
+      <Text Id="G5TimerScreenresetLabel" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">复位</Translation>
+      </Text>
+      <Text Id="G5TimerScreenelapsedInit" Alignment="Center" TypographyId="Watch48">
+        <Translation Language="GB">00:00.00</Translation>
+      </Text>
+      <Text Id="G5TimerScreenelapsed" Alignment="Center" TypographyId="Watch48">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="G5TimerScreenlabelElapsed" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">已用时间</Translation>
+      </Text>
+      <Text Id="G5TimerScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">秒表</Translation>
+      </Text>
+      <Text Id="G5LevelScreencalibrate" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">校准</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextAngleYInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextAngleY" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;°</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextY" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">Y 轴</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextAngleXInit" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextAngleX" Alignment="Center" TypographyId="Watch24">
+        <Translation Language="GB">&lt;value&gt;°</Translation>
+      </Text>
+      <Text Id="G5LevelScreentextX" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">X 轴</Translation>
+      </Text>
+      <Text Id="G5LevelScreenhint" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">拖动模拟</Translation>
+      </Text>
+      <Text Id="G5LevelScreenpageTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">水平仪</Translation>
+      </Text>
+      <Text Id="__SingleUse_C2VD" Alignment="Left" TypographyId="PanelNumber">
+        <Translation Language="GB"> 0.0°&#10;</Translation>
+      </Text>
+      <Text Id="__SingleUse_8W8E" Alignment="Left" TypographyId="PanelNumber">
+        <Translation Language="GB"> 0.0°</Translation>
+      </Text>
+      <Text Id="__SingleUse_FZDD" Alignment="Left" TypographyId="PanelNumber">
+        <Translation Language="GB">Y轴&#10;</Translation>
+      </Text>
+      <Text Id="__SingleUse_3RDS" Alignment="Left" TypographyId="PanelNumber">
+        <Translation Language="GB">X轴&#10;</Translation>
+      </Text>
+      <Text Id="__SingleUse_HPF4" Alignment="Left" TypographyId="PanelNumber">
+        <Translation Language="GB">水平仪</Translation>
+      </Text>
+      <Text Id="PanelFanSpeed" Alignment="Right" TypographyId="PanelNumber">
+        <Translation Language="GB">&lt;speed&gt;%</Translation>
+      </Text>
+      <Text Id="PanelInit" Alignment="Right" TypographyId="PanelNumber">
+        <Translation Language="GB">60</Translation>
+      </Text>
+      <Text Id="PanelLED3" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">指示灯 LD3</Translation>
+      </Text>
+      <Text Id="PanelLED1" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">指示灯 LD1</Translation>
+      </Text>
+      <Text Id="PanelMotor" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">震动马达</Translation>
+      </Text>
+      <Text Id="PanelBeep" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">蜂鸣器</Translation>
+      </Text>
+      <Text Id="PanelFan" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">风扇调速</Translation>
+      </Text>
+      <Text Id="PanelTitle" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">设备控制</Translation>
+      </Text>
+      <Text Id="PanelBack" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">‹ 返回</Translation>
+      </Text>
+      <Text Id="__SingleUse_IWR6" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_IS3R" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">控制设备</Translation>
+      </Text>
+      <Text Id="__SingleUse_5CBZ" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">返回</Translation>
+      </Text>
+      <Text Id="__SingleUse_WCID" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">环境</Translation>
+      </Text>
+      <Text Id="__SingleUse_1229" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">设置</Translation>
+      </Text>
+      <Text Id="__SingleUse_NQVX" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">健康</Translation>
+      </Text>
+      <Text Id="__SingleUse_1UFF" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">控制设备</Translation>
+      </Text>
+      <Text Id="__SingleUse_473A" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">秒表</Translation>
+      </Text>
+      <Text Id="__SingleUse_EXMS" Alignment="Left" TypographyId="Typography_00">
+        <Translation Language="GB">水平仪</Translation>
+      </Text>
+      <Text Id="test" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">2024</Translation>
+      </Text>
+      <Text Id="__SingleUse_IJV6" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">2026</Translation>
+      </Text>
+      <Text Id="__SingleUse_8LBJ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">01</Translation>
+      </Text>
+      <Text Id="__SingleUse_2F35" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">12</Translation>
+      </Text>
+      <Text Id="__SingleUse_O3YF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">12</Translation>
+      </Text>
+      <Text Id="__SingleUse_MPZF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">12</Translation>
+      </Text>
+      <Text Id="__SingleUse_BJZQ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">00</Translation>
+      </Text>
+      <Text Id="ClockSecond" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;second&gt;</Translation>
+      </Text>
+      <Text Id="systemClock" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;Hours&gt;:&lt;Minutes&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_30DF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;Month&gt;.&lt;Date&gt;</Translation>
+      </Text>
+      <Text Id="systemYear" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;Year&gt;.</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789+- :()=" WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789+- :()=" WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Small" Font="verdana.ttf" Size="16" Bpp="4" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography_00" Font="Dengb.ttf" Size="16" Bpp="4" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="PanelNumber" Font="Dengb.ttf" Size="16" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789" />
+    <Typography Id="Watch24" Font="Dengb.ttf" Size="24" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789.+-:" />
+    <Typography Id="Watch32" Font="Dengb.ttf" Size="32" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789.+-:" />
+    <Typography Id="Watch48" Font="Dengb.ttf" Size="48" Bpp="4" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789.+-:" />
+  </Typographies>
+</TextDatabase>

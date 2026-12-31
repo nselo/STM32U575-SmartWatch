@@ -1,0 +1,3330 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "BootScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 320,
+            "Height": 240
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 94,
+            "Y": 72,
+            "Width": 132,
+            "Height": 96,
+            "RelativeFilename": "st_group5_white.png"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerOnEveryTick",
+              "TickCount": 120
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "HomePage"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "MenuScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": -1,
+            "Width": 320,
+            "Height": 240,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "LevelTouch",
+            "X": 7,
+            "Y": 24,
+            "Width": 76,
+            "Height": 86,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 76,
+                "Height": 86,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "EnovimentTouch",
+            "X": 235,
+            "Y": 119,
+            "Width": 74,
+            "Height": 92,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 74,
+                "Height": 92,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "ContrlTouch",
+            "X": 235,
+            "Y": 24,
+            "Width": 74,
+            "Height": 86,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 74,
+                "Height": 86,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "SettingTouch",
+            "X": 124,
+            "Y": 119,
+            "Width": 74,
+            "Height": 92,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 74,
+                "Height": 92,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "CountsTouch",
+            "X": 124,
+            "Y": 24,
+            "Width": 74,
+            "Height": 86,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 74,
+                "Height": 86,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "HealthTouch",
+            "X": 7,
+            "Y": 119,
+            "Width": 76,
+            "Height": 92,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 76,
+                "Height": 92,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 247,
+            "Y": 138,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_environment.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2",
+            "X": 20,
+            "Y": 138,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_health.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2_1",
+            "X": 136,
+            "Y": 138,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_settings.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2_2",
+            "X": 136,
+            "Y": 38,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_stopwatch.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2_3",
+            "X": 247,
+            "Y": 38,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_control.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "image2_4",
+            "X": 20,
+            "Y": 38,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_level.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 20,
+            "Y": 90,
+            "Width": 48,
+            "Height": 17,
+            "TextId": "__SingleUse_EXMS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 144,
+            "Y": 90,
+            "Width": 32,
+            "Height": 17,
+            "TextId": "__SingleUse_473A",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2_1",
+            "X": 235,
+            "Y": 92,
+            "Width": 64,
+            "Height": 17,
+            "TextId": "__SingleUse_1UFF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2_2",
+            "X": 28,
+            "Y": 191,
+            "Width": 32,
+            "Height": 17,
+            "TextId": "__SingleUse_NQVX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2_3",
+            "X": 144,
+            "Y": 191,
+            "Width": 32,
+            "Height": 17,
+            "TextId": "__SingleUse_1229",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2_4",
+            "X": 255,
+            "Y": 191,
+            "Width": 32,
+            "Height": 17,
+            "TextId": "__SingleUse_WCID",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton1",
+            "Y": 211,
+            "Width": 320,
+            "Height": 29,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 320,
+                "Height": 29,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "LevelTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "LevelScreen"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButton1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "HomePage"
+            }
+          },
+          {
+            "InteractionName": "OpenControl",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ContrlTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ControlScreen"
+            }
+          },
+          {
+            "InteractionName": "OpenTimerScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "CountsTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "TimerScreen"
+            }
+          },
+          {
+            "InteractionName": "OpenHealthScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "HealthTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "HealthScreen"
+            }
+          },
+          {
+            "InteractionName": "OpenEnvironmentScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "EnovimentTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "EnvironmentScreen"
+            }
+          },
+          {
+            "InteractionName": "OpenSettingsScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SettingTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SettingsScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "HomePage",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 320,
+            "Height": 240,
+            "Visible": false,
+            "Color": {
+              "Red": 255,
+              "Green": 156
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "RelativeFilename": "capybara_home.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textSystemYear",
+            "X": 8,
+            "Y": 82,
+            "Width": 58,
+            "Height": 25,
+            "TextId": "systemYear",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_IJV6",
+              "UseBuffer": true,
+              "BufferSize": 5
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textSystemDate",
+            "X": 70,
+            "Y": 82,
+            "Width": 58,
+            "Height": 25,
+            "TextId": "__SingleUse_30DF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_2F35",
+              "UseBuffer": true,
+              "BufferSize": 3
+            },
+            "Wildcard2": {
+              "TextId": "__SingleUse_8LBJ",
+              "UseBuffer": true,
+              "BufferSize": 3
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textSystemClock",
+            "X": 8,
+            "Y": 18,
+            "Width": 120,
+            "Height": 49,
+            "TextId": "systemClock",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_MPZF",
+              "UseBuffer": true,
+              "BufferSize": 3
+            },
+            "Wildcard2": {
+              "TextId": "__SingleUse_O3YF",
+              "UseBuffer": true,
+              "BufferSize": 3
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textClockSecond",
+            "X": 128,
+            "Y": 42,
+            "Width": 25,
+            "Height": 25,
+            "TextId": "ClockSecond",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_BJZQ",
+              "UseBuffer": true,
+              "BufferSize": 3
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton1",
+            "Width": 320,
+            "Height": 240,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 320,
+                "Height": 240,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButton1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "ControlScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textTitle",
+            "X": 90,
+            "Y": 9,
+            "Width": 140,
+            "Height": 22,
+            "TextId": "PanelTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "boxFan",
+            "X": 10,
+            "Y": 36,
+            "Width": 300,
+            "Height": 51,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textFan",
+            "X": 24,
+            "Y": 39,
+            "Width": 134,
+            "Height": 22,
+            "TextId": "PanelFan",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "boxBeep",
+            "X": 10,
+            "Y": 91,
+            "Width": 300,
+            "Height": 32,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBeep",
+            "X": 24,
+            "Y": 98,
+            "Width": 134,
+            "Height": 22,
+            "TextId": "PanelBeep",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleBeep",
+            "X": 246,
+            "Y": 96,
+            "Width": 44,
+            "Height": 22,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "boxMotor",
+            "X": 10,
+            "Y": 127,
+            "Width": 300,
+            "Height": 32,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textMotor",
+            "X": 24,
+            "Y": 134,
+            "Width": 134,
+            "Height": 22,
+            "TextId": "PanelMotor",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleMotor",
+            "X": 246,
+            "Y": 132,
+            "Width": 44,
+            "Height": 22,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "boxLED1",
+            "X": 10,
+            "Y": 163,
+            "Width": 300,
+            "Height": 32,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textLED1",
+            "X": 24,
+            "Y": 170,
+            "Width": 134,
+            "Height": 22,
+            "TextId": "PanelLED1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleLED1",
+            "X": 246,
+            "Y": 168,
+            "Width": 44,
+            "Height": 22,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "boxLED3",
+            "X": 10,
+            "Y": 199,
+            "Width": 300,
+            "Height": 32,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textLED3",
+            "X": 24,
+            "Y": 206,
+            "Width": 134,
+            "Height": 22,
+            "TextId": "PanelLED3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleLED3",
+            "X": 246,
+            "Y": 204,
+            "Width": 44,
+            "Height": 22,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textFanSpeed",
+            "X": 222,
+            "Y": 39,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelFanSpeed",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            },
+            "Wildcard1": {
+              "TextId": "PanelInit",
+              "UseBuffer": true,
+              "BufferSize": 4
+            }
+          },
+          {
+            "Type": "Slider",
+            "Name": "sliderFan",
+            "X": 20,
+            "Y": 61,
+            "Width": 280,
+            "Height": 26,
+            "IsHorizontalSlider": true,
+            "BackgroundUnselected": "panel_empty.png",
+            "BackgroundSelected": "panel_full.png",
+            "Indicator": "panel_thumb.png",
+            "BackgroundX": 10,
+            "BackgroundY": 10,
+            "IndicatorPos": 2,
+            "IndicatorMax": 258,
+            "ValueMax": 100,
+            "InitValue": 60
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "BackToMenu",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "LevelScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5LevelScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hint",
+            "X": 235,
+            "Y": 9,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5LevelScreenhint",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "boxLevel",
+            "X": 10,
+            "Y": 44,
+            "Width": 180,
+            "Height": 186,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "imageDial",
+            "X": 26,
+            "Y": 63,
+            "Width": 148,
+            "Height": 148,
+            "RelativeFilename": "level_dial.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imageBubble",
+            "X": 86,
+            "Y": 123,
+            "Width": 28,
+            "Height": 28,
+            "RelativeFilename": "level_bubble.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "boxX",
+            "X": 198,
+            "Y": 44,
+            "Width": 112,
+            "Height": 66,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textX",
+            "X": 198,
+            "Y": 50,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "G5LevelScreentextX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAngleX",
+            "X": 198,
+            "Y": 73,
+            "Width": 112,
+            "Height": 32,
+            "TextId": "G5LevelScreentextAngleX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            },
+            "Wildcard1": {
+              "TextId": "G5LevelScreentextAngleXInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "boxY",
+            "X": 198,
+            "Y": 117,
+            "Width": 112,
+            "Height": 66,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textY",
+            "X": 198,
+            "Y": 123,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "G5LevelScreentextY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAngleY",
+            "X": 198,
+            "Y": 146,
+            "Width": 112,
+            "Height": 32,
+            "TextId": "G5LevelScreentextAngleY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            },
+            "Wildcard1": {
+              "TextId": "G5LevelScreentextAngleYInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "calibrateBox",
+            "X": 198,
+            "Y": 192,
+            "Width": 112,
+            "Height": 38,
+            "Color": {
+              "Red": 255,
+              "Green": 205,
+              "Blue": 136
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "calibrate",
+            "X": 198,
+            "Y": 202,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "G5LevelScreencalibrate",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "TimerScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5TimerScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "timerCard",
+            "X": 10,
+            "Y": 44,
+            "Width": 300,
+            "Height": 137,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "labelElapsed",
+            "X": 10,
+            "Y": 58,
+            "Width": 300,
+            "Height": 24,
+            "TextId": "G5TimerScreenlabelElapsed",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "elapsed",
+            "X": 10,
+            "Y": 86,
+            "Width": 300,
+            "Height": 56,
+            "TextId": "G5TimerScreenelapsed",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5TimerScreenelapsedInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "rail",
+            "X": 30,
+            "Y": 157,
+            "Width": 260,
+            "Height": 5,
+            "Color": {
+              "Red": 235,
+              "Green": 224,
+              "Blue": 202
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "progress",
+            "X": 30,
+            "Y": 157,
+            "Width": 1,
+            "Height": 5,
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "resetLabelBox",
+            "X": 10,
+            "Y": 192,
+            "Width": 144,
+            "Height": 38,
+            "Color": {
+              "Red": 255,
+              "Green": 205,
+              "Blue": 136
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "resetLabel",
+            "X": 10,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "TextId": "G5TimerScreenresetLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "startLabelBox",
+            "X": 166,
+            "Y": 192,
+            "Width": 144,
+            "Height": 38,
+            "Color": {
+              "Red": 169,
+              "Green": 229,
+              "Blue": 190
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "startLabel",
+            "X": 166,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "TextId": "G5TimerScreenstartLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pauseLabel",
+            "X": 166,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "Visible": false,
+            "TextId": "G5TimerScreenpauseLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "resumeLabel",
+            "X": 166,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "Visible": false,
+            "TextId": "G5TimerScreenresumeLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "HealthScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5HealthScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hint",
+            "X": 235,
+            "Y": 9,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5HealthScreenhint",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "pulseCard",
+            "X": 10,
+            "Y": 44,
+            "Width": 147,
+            "Height": 85,
+            "Color": {
+              "Red": 255,
+              "Green": 226,
+              "Blue": 218
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pulseTitle",
+            "X": 10,
+            "Y": 54,
+            "Width": 147,
+            "Height": 24,
+            "TextId": "G5HealthScreenpulseTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 190,
+              "Green": 65,
+              "Blue": 59
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pulse",
+            "X": 10,
+            "Y": 80,
+            "Width": 147,
+            "Height": 40,
+            "TextId": "G5HealthScreenpulse",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 190,
+              "Green": 65,
+              "Blue": 59
+            },
+            "Wildcard1": {
+              "TextId": "G5HealthScreenpulseInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "oxygenCard",
+            "X": 163,
+            "Y": 44,
+            "Width": 147,
+            "Height": 85,
+            "Color": {
+              "Red": 222,
+              "Green": 241,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "oxygenTitle",
+            "X": 163,
+            "Y": 54,
+            "Width": 147,
+            "Height": 24,
+            "TextId": "G5HealthScreenoxygenTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 39,
+              "Green": 102,
+              "Blue": 141
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "oxygen",
+            "X": 163,
+            "Y": 80,
+            "Width": 147,
+            "Height": 40,
+            "TextId": "G5HealthScreenoxygen",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 39,
+              "Green": 102,
+              "Blue": 141
+            },
+            "Wildcard1": {
+              "TextId": "G5HealthScreenoxygenInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "waveCard",
+            "X": 10,
+            "Y": 136,
+            "Width": 300,
+            "Height": 46,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "axis",
+            "X": 22,
+            "Y": 158,
+            "Width": 276,
+            "Height": 1,
+            "Color": {
+              "Red": 237,
+              "Green": 217,
+              "Blue": 205
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "stopLabelBox",
+            "X": 10,
+            "Y": 192,
+            "Width": 300,
+            "Height": 38,
+            "Color": {
+              "Red": 255,
+              "Green": 199,
+              "Blue": 189
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "stopLabel",
+            "X": 10,
+            "Y": 202,
+            "Width": 300,
+            "Height": 24,
+            "TextId": "G5HealthScreenstopLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "measureLabel",
+            "X": 10,
+            "Y": 202,
+            "Width": 300,
+            "Height": 24,
+            "Visible": false,
+            "TextId": "G5HealthScreenmeasureLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "EnvironmentScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hint",
+            "X": 235,
+            "Y": 9,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenhint",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "temperatureCard",
+            "X": 10,
+            "Y": 44,
+            "Width": 300,
+            "Height": 58,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "temperatureIcon",
+            "X": 22,
+            "Y": 52,
+            "Width": 42,
+            "Height": 42,
+            "RelativeFilename": "watch_temperature.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "temperatureLabel",
+            "X": 75,
+            "Y": 63,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreentemperatureLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "temperature",
+            "X": 152,
+            "Y": 55,
+            "Width": 95,
+            "Height": 40,
+            "TextId": "G5EnvironmentScreentemperature",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 190,
+              "Green": 65,
+              "Blue": 59
+            },
+            "Wildcard1": {
+              "TextId": "G5EnvironmentScreentemperatureInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "temperatureUnit",
+            "X": 257,
+            "Y": 65,
+            "Width": 45,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreentemperatureUnit",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 190,
+              "Green": 65,
+              "Blue": 59
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "humidityCard",
+            "X": 10,
+            "Y": 108,
+            "Width": 300,
+            "Height": 58,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "humidityIcon",
+            "X": 22,
+            "Y": 116,
+            "Width": 42,
+            "Height": 42,
+            "RelativeFilename": "watch_humidity.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "humidityLabel",
+            "X": 75,
+            "Y": 127,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenhumidityLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "humidity",
+            "X": 152,
+            "Y": 119,
+            "Width": 95,
+            "Height": 40,
+            "TextId": "G5EnvironmentScreenhumidity",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 39,
+              "Green": 102,
+              "Blue": 141
+            },
+            "Wildcard1": {
+              "TextId": "G5EnvironmentScreenhumidityInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "humidityUnit",
+            "X": 257,
+            "Y": 129,
+            "Width": 45,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenhumidityUnit",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 39,
+              "Green": 102,
+              "Blue": 141
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "lightCard",
+            "X": 10,
+            "Y": 172,
+            "Width": 300,
+            "Height": 58,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "lightIcon",
+            "X": 22,
+            "Y": 180,
+            "Width": 42,
+            "Height": 42,
+            "RelativeFilename": "watch_light.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "lightLabel",
+            "X": 75,
+            "Y": 191,
+            "Width": 80,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenlightLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "light",
+            "X": 152,
+            "Y": 183,
+            "Width": 95,
+            "Height": 40,
+            "TextId": "G5EnvironmentScreenlight",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 151,
+              "Green": 87,
+              "Blue": 7
+            },
+            "Wildcard1": {
+              "TextId": "G5EnvironmentScreenlightInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "lightUnit",
+            "X": 257,
+            "Y": 193,
+            "Width": 45,
+            "Height": 24,
+            "TextId": "G5EnvironmentScreenlightUnit",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 151,
+              "Green": 87,
+              "Blue": 7
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "SettingsScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5SettingsScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "timeCard",
+            "X": 10,
+            "Y": 39,
+            "Width": 300,
+            "Height": 36,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "timeLabel",
+            "X": 24,
+            "Y": 47,
+            "Width": 145,
+            "Height": 24,
+            "TextId": "G5SettingsScreentimeLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "timeLink",
+            "X": 175,
+            "Y": 47,
+            "Width": 114,
+            "Height": 24,
+            "TextId": "G5SettingsScreentimeLink",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "timeTouch",
+            "X": 10,
+            "Y": 39,
+            "Width": 300,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 300,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "formatCard",
+            "X": 10,
+            "Y": 78,
+            "Width": 300,
+            "Height": 36,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "formatLabel",
+            "X": 24,
+            "Y": 86,
+            "Width": 145,
+            "Height": 24,
+            "TextId": "G5SettingsScreenformatLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "formatSwitch",
+            "X": 246,
+            "Y": 85,
+            "Width": 44,
+            "Height": 22,
+            "InitialStatePressed": true,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "secondsCard",
+            "X": 10,
+            "Y": 117,
+            "Width": 300,
+            "Height": 36,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "secondsLabel",
+            "X": 24,
+            "Y": 125,
+            "Width": 145,
+            "Height": 24,
+            "TextId": "G5SettingsScreensecondsLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "secondsSwitch",
+            "X": 246,
+            "Y": 124,
+            "Width": 44,
+            "Height": 22,
+            "InitialStatePressed": true,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "soundCard",
+            "X": 10,
+            "Y": 156,
+            "Width": 300,
+            "Height": 36,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "soundLabel",
+            "X": 24,
+            "Y": 164,
+            "Width": 145,
+            "Height": 24,
+            "TextId": "G5SettingsScreensoundLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "soundSwitch",
+            "X": 246,
+            "Y": 163,
+            "Width": 44,
+            "Height": 22,
+            "Pressed": "panel_on.png",
+            "Released": "panel_off.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "aboutCard",
+            "X": 10,
+            "Y": 195,
+            "Width": 300,
+            "Height": 36,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "aboutLabel",
+            "X": 24,
+            "Y": 203,
+            "Width": 145,
+            "Height": 24,
+            "TextId": "G5SettingsScreenaboutLabel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "aboutLink",
+            "X": 175,
+            "Y": 203,
+            "Width": 114,
+            "Height": 24,
+            "TextId": "G5SettingsScreenaboutLink",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "aboutTouch",
+            "X": 10,
+            "Y": 195,
+            "Width": 300,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 300,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          },
+          {
+            "InteractionName": "GotimeTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "timeTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ClockScreen"
+            }
+          },
+          {
+            "InteractionName": "GoaboutTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "aboutTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AboutScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "AboutScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5AboutScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "info",
+            "X": 10,
+            "Y": 44,
+            "Width": 300,
+            "Height": 186,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "brand",
+            "X": 136,
+            "Y": 55,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "icon_settings.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "name",
+            "X": 20,
+            "Y": 107,
+            "Width": 280,
+            "Height": 32,
+            "TextId": "G5AboutScreenname",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modelName",
+            "X": 20,
+            "Y": 146,
+            "Width": 280,
+            "Height": 24,
+            "TextId": "G5AboutScreenmodelName",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "displayInfo",
+            "X": 15,
+            "Y": 178,
+            "Width": 290,
+            "Height": 24,
+            "TextId": "G5AboutScreendisplayInfo",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SettingsScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "ClockScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "boxBackground",
+            "Width": 320,
+            "Height": 240,
+            "LockPosition": true,
+            "Color": {
+              "Red": 255,
+              "Green": 240,
+              "Blue": 192
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textBack",
+            "X": 12,
+            "Y": 9,
+            "Width": 68,
+            "Height": 22,
+            "TextId": "PanelBack",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pageTitle",
+            "X": 80,
+            "Y": 9,
+            "Width": 160,
+            "Height": 24,
+            "TextId": "G5ClockScreenpageTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backTouch",
+            "Width": 78,
+            "Height": 36,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "clockCard",
+            "X": 10,
+            "Y": 44,
+            "Width": 300,
+            "Height": 137,
+            "Color": {
+              "Red": 255,
+              "Green": 252,
+              "Blue": 240
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "yearTitle",
+            "X": 12,
+            "Y": 48,
+            "Width": 72,
+            "Height": 24,
+            "TextId": "G5ClockScreenyearTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "yearPlus",
+            "X": 12,
+            "Y": 69,
+            "Width": 72,
+            "Height": 32,
+            "TextId": "G5ClockScreenyearPlus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "year",
+            "X": 12,
+            "Y": 105,
+            "Width": 72,
+            "Height": 32,
+            "TextId": "G5ClockScreenyear",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5ClockScreenyearInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "yearMinus",
+            "X": 12,
+            "Y": 142,
+            "Width": 72,
+            "Height": 32,
+            "TextId": "G5ClockScreenyearMinus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "monthTitle",
+            "X": 84,
+            "Y": 48,
+            "Width": 56,
+            "Height": 24,
+            "TextId": "G5ClockScreenmonthTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "monthPlus",
+            "X": 84,
+            "Y": 69,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenmonthPlus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "month",
+            "X": 84,
+            "Y": 105,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenmonth",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5ClockScreenmonthInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "monthMinus",
+            "X": 84,
+            "Y": 142,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenmonthMinus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dayTitle",
+            "X": 140,
+            "Y": 48,
+            "Width": 56,
+            "Height": 24,
+            "TextId": "G5ClockScreendayTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dayPlus",
+            "X": 140,
+            "Y": 69,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreendayPlus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "day",
+            "X": 140,
+            "Y": 105,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenday",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5ClockScreendayInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dayMinus",
+            "X": 140,
+            "Y": 142,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreendayMinus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hourTitle",
+            "X": 196,
+            "Y": 48,
+            "Width": 56,
+            "Height": 24,
+            "TextId": "G5ClockScreenhourTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hourPlus",
+            "X": 196,
+            "Y": 69,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenhourPlus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hour",
+            "X": 196,
+            "Y": 105,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenhour",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5ClockScreenhourInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hourMinus",
+            "X": 196,
+            "Y": 142,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenhourMinus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "minuteTitle",
+            "X": 252,
+            "Y": 48,
+            "Width": 56,
+            "Height": 24,
+            "TextId": "G5ClockScreenminuteTitle",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "minutePlus",
+            "X": 252,
+            "Y": 69,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenminutePlus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "minute",
+            "X": 252,
+            "Y": 105,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenminute",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            },
+            "Wildcard1": {
+              "TextId": "G5ClockScreenminuteInit",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "minuteMinus",
+            "X": 252,
+            "Y": 142,
+            "Width": 56,
+            "Height": 32,
+            "TextId": "G5ClockScreenminuteMinus",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 38,
+              "Green": 115,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "syncBox",
+            "X": 10,
+            "Y": 192,
+            "Width": 144,
+            "Height": 38,
+            "Color": {
+              "Red": 255,
+              "Green": 205,
+              "Blue": 136
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "sync",
+            "X": 10,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "TextId": "G5ClockScreensync",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "applyBox",
+            "X": 166,
+            "Y": 192,
+            "Width": 144,
+            "Height": 38,
+            "Color": {
+              "Red": 169,
+              "Green": 229,
+              "Blue": 190
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "apply",
+            "X": 166,
+            "Y": 202,
+            "Width": 144,
+            "Height": 24,
+            "TextId": "G5ClockScreenapply",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 84,
+              "Green": 45,
+              "Blue": 22
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "saveTouch",
+            "X": 166,
+            "Y": 192,
+            "Width": 144,
+            "Height": 38,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 144,
+                "Height": 38,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GobackTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SettingsScreen"
+            }
+          },
+          {
+            "InteractionName": "GosaveTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "saveTouch"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SettingsScreen"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "MyApplication",
+    "Resolution": {
+      "Width": 320,
+      "Height": 240
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "BootScreen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 320,
+        "Height": 240
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32U5",
+    "SubFamily": "STM32U575/585",
+    "Toolchain": "MDK-ARM V5.32",
+    "Platform": "m33",
+    "ProjectFile": "../29-1_STM32U575_TouchGFX_View_Text.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.21.2"
+}

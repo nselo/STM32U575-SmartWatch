@@ -1,0 +1,62 @@
+# TouchGFX simulator output
+/TouchGFX/build/
+/TouchGFX/simulator/msvs/.vs/
+/TouchGFX/simulator/msvs/Debug/
+/TouchGFX/simulator/msvs/Release/
+# Keil build products and local UI settings
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/*.lst
+/MDK-ARM/*/*.axf
+/MDK-ARM/*/*.d
+/MDK-ARM/*/*.dep
+/MDK-ARM/*/*.hex
+/MDK-ARM/*/*.htm
+/MDK-ARM/*/*.lnp
+/MDK-ARM/*/*.map
+/MDK-ARM/*/*.o
+Thumbs.db
+Desktop.ini
+
+# Private device pairing and Wi-Fi settings
+/Core/Inc/watch_local.h
+/MDK-ARM/*/*.__i
+/MDK-ARM/*/*.bin
+
+# External dependencies restored by scripts/restore-deps.ps1
+# TouchGFX 4.21.2 framework, libraries and conversion tools
+/Middlewares/ST/touchgfx/
+# TouchGFX Designer automatic backups of the framework
+/Middlewares/ST/touchgfx_backup*/
+
+# Original font files are restored from the local OS or TouchGFX installation
+/TouchGFX/assets/fonts/*.ttf
+/TouchGFX/assets/fonts/*.otf
+/TouchGFX/assets/fonts/*.bdf
+/TouchGFX/assets/fonts/*.TTF
+/TouchGFX/assets/fonts/*.OTF
+/TouchGFX/assets/fonts/*.BDF
+
+# TouchGFX Designer local state (contains the developer's installation path)
+/TouchGFX/generated/user.config
+
+# Build and debug logs
+*.log
+
+# Local debug state, transient output and credentials
+/MDK-ARM/*.uvoptx
+/TouchGFX/generated/*/cache/
+*.exe
+*.elf
+*.axf
+*.bin
+*.hex
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env*
+__pycache__/
+*.pyc
